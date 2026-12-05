@@ -7,6 +7,21 @@ If a vehicle is stationary, state the orientation of the surface hit in the orie
 If a vehicle is moving, state the relative orientation of movement in the orientation field.
 
 Event, TargetVehicle, Distance, Orientation, TargetSpeed, OwnSpeed
+
+2026-12-05
+Diff v. Conq
+X
+
+Pradesh #2
+@k @SU-100P @1.847, 1.837 @diag @0,0 @0,0
+@kb @T-54 (1947) @0.235 @near-perp @0 @0
+
+Pradesh #2
+@k @T-54 (1949) @1.964 @diag
+@k @T-54 (1947) @2.018 @diag
+@k @PT-76-57 @2.012 @diag
+@k @ASU-85 @2.160 @diag @0 @0
+
 2026-11-17
 BR 8.0
 Diff v. Conq. +1
@@ -17,7 +32,7 @@ Pradesh #2
 
 2026-10-31
 BR 7.7
-Diff v. Conq
+Diff v. Conq -1
 
 Pradesh #1
 @k @IS-3 @0.58 @near-perp @0 @0

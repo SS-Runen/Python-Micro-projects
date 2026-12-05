@@ -49,16 +49,6 @@ BR 8.0
 Diff v. Cent 0
 
 Second Battle of El Alamein #1
-@k @IS-3 @1.58, 1.572 @near-para, perp
-@kb @IS-4M @1.646 @diag @0 @0
-
-Pradesh #2
-@k @SU-100P @1.768 @near-perp
-@k @ASU-85 @1.659 @diag @0 @0
-@kb @IS-6 @1.275 @near-perp @0 @0
-@kb @IS-6 @0.915 @perp @0 @0
-
-Second Battle of El Alamein #1
 @kb @Type 63 @1.033 @diag @0 @0
 
 2026-05-24
