@@ -8,8 +8,20 @@ If a vehicle is moving, state the relative orientation of movement in the orient
 
 Event, TargetVehicle, Distance, Orientation, TargetSpeed, OwnSpeed
 
-2026-12-05
+2026-12-07
+BR 8.0
 Diff v. Conq
+X
+
+Pradesh #1
+@kb @PLZ05 @1.698 @para @0 @0
+@k @PLZ05 @2.161 @near-para @0 @0
+@k @BTR-ZD 21.371 @para
+@k @PLZ05 @0.340 @diag @0 @0
+
+2026-12-05
+BR 7.7
+Diff v. Conq +1
 X
 
 Pradesh #2
