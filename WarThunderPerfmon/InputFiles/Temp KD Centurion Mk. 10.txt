@@ -21,7 +21,7 @@ Pradesh #1
 
 2026-12-05
 BR 7.7
-Diff v. Conq +1
+Diff v. Conq 0
 X
 
 Pradesh #2

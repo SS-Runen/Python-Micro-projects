@@ -17,6 +17,14 @@ All battles that do not meet the minimum target fighting range (2km for BR 7 and
 
 Event, TargetVehicle, Distance, Orientation, TargetSpeed, OwnSpeed
 
+2026-12-07
+BR 8.0
+Diff v. Cent
+X
+
+Pradesh #1
+@k @SU-122-54 @2.010 @para @0 @0
+
 2026-10-11
 BR 7.7
 Diff v. Cent. +1
