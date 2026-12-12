@@ -10,7 +10,7 @@ Event, TargetVehicle, Distance, Orientation, TargetSpeed, OwnSpeed
 
 2026-12-07
 BR 8.0
-Diff v. Conq
+Diff v. Conq +1
 X
 
 Pradesh #1
