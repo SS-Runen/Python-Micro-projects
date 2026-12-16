@@ -10,13 +10,19 @@ Event, TargetVehicle, Distance, Orientation, TargetSpeed, OwnSpeed
 
 2026-12-07
 BR 8.0
+X
+
+Pradesh #2
+@kb @PLZ05 @2.182 @para @5 @0
+
+2026-12-07
+BR 8.0
 Diff v. Conq +1
 X
 
 Pradesh #1
 @kb @PLZ05 @1.698 @para @0 @0
 @k @PLZ05 @2.161 @near-para @0 @0
-@k @BTR-ZD 21.371 @para
 @k @PLZ05 @0.340 @diag @0 @0
 
 2026-12-05
@@ -29,9 +35,9 @@ Pradesh #2
 @kb @T-54 (1947) @0.235 @near-perp @0 @0
 
 Pradesh #2
-@k @T-54 (1949) @1.964 @diag
-@k @T-54 (1947) @2.018 @diag
-@k @PT-76-57 @2.012 @diag
+@k @T-54 (1949) @1.964 @diag @5 @0
+@k @T-54 (1947) @2.018 @diag @-4 @0
+@k @PT-76-57 @2.012 @diag @11 @0
 @k @ASU-85 @2.160 @diag @0 @0
 
 2026-11-17
@@ -51,13 +57,6 @@ Pradesh #1
 @k @M53/59 @1.64 @diag @0 @0
 @k @T-44-100 @0.8 @diag @0 @0
 @k @T-54 (1949) @1.4 @near-para @0 @0
-
-2026-10-18
-BR 8.0
-Diff v. Conq 0
-
-Pradesh #2
-@K @T-54 (1949) @1.666 @diag
 
 2026-10-13
 BR 8.0

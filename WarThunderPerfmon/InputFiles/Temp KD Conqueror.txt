@@ -24,8 +24,6 @@ X
 
 Pradesh #1
 @k @T-54 (1949) @2.006 @diag @0 @0
-@k @TO-55 @1.887 @near-para
-@kb @Type 62 @0.477 @perp
 
 2026-12-07
 BR 8.0

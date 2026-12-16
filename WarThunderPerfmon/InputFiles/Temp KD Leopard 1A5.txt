@@ -2,6 +2,14 @@ All battles that do not meet the minimum target fighting range (2km for BR 7 and
 
 Event, Vehicle, Distance, Orientation, Speed, SelfSpeed
 
+2026-12-13
+Diff. v. Olifant
+
+Pradesh #1
+@k @Object 435 @1.798 @diag
+@k @WZ305 @1.6 @para @0 @0
+@k @T-55AMD-1 @0.405 @diag @0 @0
+
 2026-10-24
 Diff. v. Olifant 0
 
