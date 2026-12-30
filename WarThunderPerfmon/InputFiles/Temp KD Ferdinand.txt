@@ -1,6 +1,14 @@
 If there were no kills or deaths in a match, it is not counted in the vehicle ratio balance.
 All battles that do not meet the minimum target fighting range (2km) is not counted in the vehicle battle count balance.
 
+2026-12-31
+Diff v. Tiger II Nr. 1-50
+
+Fire Arc #2 [Battle]
+@k @IS-2 (1944) @1.677 @diag @0 @0
+@k @T1E1 (90) @1.489 @diag @0 @0
+@kb @T-44 @1.451 @near-perp @0 @0
+
 2026-08-21
 Diff v. Tiger II Nr. 1-50 0
 

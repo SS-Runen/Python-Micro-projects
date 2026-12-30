@@ -10,7 +10,8 @@ Event, TargetVehicle, Distance, Orientation, TargetSpeed, OwnSpeed
 
 2026-12-30
 BR 7.7
-Diff v. Conq
+Diff v. Conq +1
+X
 
 Second Battle of El Alamein #1
 @k @IS-4M @2.298 @diag @0 @0
