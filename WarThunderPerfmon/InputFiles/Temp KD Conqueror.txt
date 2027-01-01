@@ -19,7 +19,7 @@ Event, TargetVehicle, Distance, Orientation, TargetSpeed, OwnSpeed
 
 2026-12-12
 BR 8.0
-Diff. v. Cent -1
+Diff. v. Cent 0
 X
 
 Pradesh #1

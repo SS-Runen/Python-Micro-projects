@@ -1,6 +1,15 @@
 On 2025-10-05, it was decided to stop tracking battles without events ~2 km or more for the Challenger 2 and higher BRs.
 Kills that round of to 2 km at the second decimal, e.g. 1.95 km, are counted.
 
+2026-12-31
+
+Second Battle of El Alamein #1
+@k @2S25M @1.121 @perp
+@k @2S38 @1.986 @para @0 @0
+@k @ZTZ96A (P) @1.842, 1.818 @diag,diag
+@k @PTZ89 @1.402,1.402 @diag,diag
+@k @2S6 @2.033 @diag
+
 2026-11-16
 
 Pradesh #1
@@ -15,7 +24,7 @@ Pradesh #1
 
 2026-04-10
 
-Second Battle of El Alamein
+Second Battle of El Alamein #1
 @k @T-72B3 @1.4 @perp @0 @0
 @k @T-72 @1.525 @near-perp @0 @0
 
